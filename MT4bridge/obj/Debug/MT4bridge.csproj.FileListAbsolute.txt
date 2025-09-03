@@ -1,0 +1,7 @@
+c:\users\administrator\documents\visual studio 2015\Projects\MT4bridge\MT4bridge\obj\Debug\MT4bridge.csprojResolveAssemblyReference.cache
+c:\users\administrator\documents\visual studio 2015\Projects\MT4bridge\MT4bridge\bin\Debug\MT4bridge.dll
+c:\users\administrator\documents\visual studio 2015\Projects\MT4bridge\MT4bridge\bin\Debug\MT4bridge.pdb
+c:\users\administrator\documents\visual studio 2015\Projects\MT4bridge\MT4bridge\bin\Debug\Newtonsoft.Json.dll
+c:\users\administrator\documents\visual studio 2015\Projects\MT4bridge\MT4bridge\bin\Debug\Newtonsoft.Json.xml
+c:\users\administrator\documents\visual studio 2015\Projects\MT4bridge\MT4bridge\obj\Debug\MT4bridge.dll
+c:\users\administrator\documents\visual studio 2015\Projects\MT4bridge\MT4bridge\obj\Debug\MT4bridge.pdb
